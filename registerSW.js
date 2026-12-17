@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/ADHS-Copilot-Updates/sw.js', { scope: '/ADHS-Copilot-Updates/' })})}
